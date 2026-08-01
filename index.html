@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Event Registration</title>
+
+    <!-- Link CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <h1>Student Event Registration</h1>
+</header>
+
+<div class="container">
+
+    <h2>Register Student</h2>
+
+    <input type="text" id="name" placeholder="Enter Student Name">
+
+    <input type="text" id="roll" placeholder="Enter Roll Number">
+
+    <select id="gender">
+        <option value="">Select Gender</option>
+        <option>Male</option>
+        <option>Female</option>
+    </select>
+
+    <select id="department">
+        <option value="">Select Department</option>
+        <option>Computer Engineering</option>
+        <option>Information Technology</option>
+        <option>Mechanical Engineering</option>
+        <option>Civil Engineering</option>
+        <option>Electrical Engineering</option>
+    </select>
+
+    <select id="event">
+        <option value="">Select Event</option>
+        <option>Coding Competition</option>
+        <option>Hackathon</option>
+        <option>Quiz Competition</option>
+        <option>Poster Presentation</option>
+        <option>Sports</option>
+    </select>
+
+    <button onclick="registerStudent()">Register</button>
+
+</div>
+
+<table id="studentTable">
+
+    <thead>
+        <tr>
+            <th>Student Name</th>
+            <th>Roll No.</th>
+            <th>Gender</th>
+            <th>Department</th>
+            <th>Event</th>
+        </tr>
+    </thead>
+
+    <tbody></tbody>
+
+</table>
+
+<!-- Link JavaScript -->
+<script src="script.js"></script>
+
+</body>
+</html>
